@@ -151,6 +151,11 @@ mod live {
                 }
             }
             if let Err(error) = fs::remove_dir_all(&self.root) {
+                assert!(
+                    thread::panicking(),
+                    "fixture cleanup failed for {}: {error}",
+                    self.root.display()
+                );
                 eprintln!(
                     "fixture cleanup failed for {}: {error}",
                     self.root.display()
