@@ -593,7 +593,7 @@ checksum = "1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0"
 [[package]]
 name = "auth-wire"
 version = "0.9.48"
-source = "git+https://github.com/dhiway/commons-node-client.git?rev=2460a97632f01bbb7c08a8c57e1935238f037699#2460a97632f01bbb7c08a8c57e1935238f037699"
+source = "git+https://github.com/dhiway/commons-node-client.git?rev=1d15d693d992d4c6668f91eddfe9758bb4f3a2f8#1d15d693d992d4c6668f91eddfe9758bb4f3a2f8"
 dependencies = [
  "anyhow",
  "blake3",
@@ -1074,7 +1074,7 @@ checksum = "2382f75942f4b3be3690fe4f86365e9c853c1587d6ee58212cebf6e2a9ccd101"
 [[package]]
 name = "commons-node-client"
 version = "0.9.48"
-source = "git+https://github.com/dhiway/commons-node-client.git?rev=2460a97632f01bbb7c08a8c57e1935238f037699#2460a97632f01bbb7c08a8c57e1935238f037699"
+source = "git+https://github.com/dhiway/commons-node-client.git?rev=1d15d693d992d4c6668f91eddfe9758bb4f3a2f8#1d15d693d992d4c6668f91eddfe9758bb4f3a2f8"
 dependencies = [
  "anyhow",
  "auth-wire",
@@ -2890,7 +2890,7 @@ checksum = "791930b43c0d5973160d90a8f3894509f2b273430f5c5c73b668636d0287c5c0"
 [[package]]
 name = "iroh"
 version = "1.5.0"
-source = "git+https://github.com/dhiway/iroh?rev=53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0#53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0"
+source = "git+https://github.com/dhiway/iroh?rev=c14b9b948e37d4fcc94955901ace9971ef14ed2f#c14b9b948e37d4fcc94955901ace9971ef14ed2f"
 dependencies = [
  "backon",
  "blake3",
@@ -2939,7 +2939,7 @@ dependencies = [
 [[package]]
 name = "iroh-base"
 version = "1.5.0"
-source = "git+https://github.com/dhiway/iroh?rev=53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0#53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0"
+source = "git+https://github.com/dhiway/iroh?rev=c14b9b948e37d4fcc94955901ace9971ef14ed2f#c14b9b948e37d4fcc94955901ace9971ef14ed2f"
 dependencies = [
  "curve25519-dalek 5.0.0",
  "data-encoding",
@@ -2999,7 +2999,7 @@ dependencies = [
 [[package]]
 name = "iroh-dns"
 version = "1.5.0"
-source = "git+https://github.com/dhiway/iroh?rev=53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0#53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0"
+source = "git+https://github.com/dhiway/iroh?rev=c14b9b948e37d4fcc94955901ace9971ef14ed2f#c14b9b948e37d4fcc94955901ace9971ef14ed2f"
 dependencies = [
  "arc-swap",
  "cfg_aliases",
@@ -3086,7 +3086,7 @@ dependencies = [
 [[package]]
 name = "iroh-relay"
 version = "1.5.0"
-source = "git+https://github.com/dhiway/iroh?rev=53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0#53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0"
+source = "git+https://github.com/dhiway/iroh?rev=c14b9b948e37d4fcc94955901ace9971ef14ed2f#c14b9b948e37d4fcc94955901ace9971ef14ed2f"
 dependencies = [
  "blake3",
  "bytes",
@@ -3958,7 +3958,7 @@ dependencies = [
 [[package]]
 name = "noq"
 version = "1.5.0"
-source = "git+https://github.com/dhiway/noq?rev=a651c1353017ab6643ea65880ce390fcd2df547d#a651c1353017ab6643ea65880ce390fcd2df547d"
+source = "git+https://github.com/dhiway/noq?rev=95f5b865476841202c8b6e4daff09271a3afefd7#95f5b865476841202c8b6e4daff09271a3afefd7"
 dependencies = [
  "bytes",
  "cfg_aliases",
@@ -3979,7 +3979,7 @@ dependencies = [
 [[package]]
 name = "noq-proto"
 version = "1.5.0"
-source = "git+https://github.com/dhiway/noq?rev=a651c1353017ab6643ea65880ce390fcd2df547d#a651c1353017ab6643ea65880ce390fcd2df547d"
+source = "git+https://github.com/dhiway/noq?rev=95f5b865476841202c8b6e4daff09271a3afefd7#95f5b865476841202c8b6e4daff09271a3afefd7"
 dependencies = [
  "aes-gcm",
  "bytes",
@@ -4007,7 +4007,7 @@ dependencies = [
 [[package]]
 name = "noq-udp"
 version = "1.5.0"
-source = "git+https://github.com/dhiway/noq?rev=a651c1353017ab6643ea65880ce390fcd2df547d#a651c1353017ab6643ea65880ce390fcd2df547d"
+source = "git+https://github.com/dhiway/noq?rev=95f5b865476841202c8b6e4daff09271a3afefd7#95f5b865476841202c8b6e4daff09271a3afefd7"
 dependencies = [
  "cfg_aliases",
  "libc",
@@ -4189,7 +4189,7 @@ checksum = "7e036b411754132fd6b74e94b74e9a13c5cf606fa93d1885c35860d3060820b1"
 [[package]]
 name = "origin-protocol"
 version = "0.9.36"
-source = "git+https://github.com/dhiway/origin-protocol?rev=5508eb19f905bf198e4d2602793d853487a7b375#5508eb19f905bf198e4d2602793d853487a7b375"
+source = "git+https://github.com/dhiway/origin-protocol?rev=2e8b574b1215036cfc12e2273fcdf951e6091356#2e8b574b1215036cfc12e2273fcdf951e6091356"
 dependencies = [
  "anyhow",
  "async-channel",
