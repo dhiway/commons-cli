@@ -105,6 +105,10 @@ canonical file at the pinned revision; `scripts/check-transport-pins.py`
 compares them against this repository's `Cargo.lock`, so the copy must be
 refreshed in the same commit as a client re-pin.
 
+The reviewed client reconciliation and real-node AWS gate are documented in
+[docs/beta-integration.md](docs/beta-integration.md), including command coverage
+and the required exact-count log check.
+
 ## Licence
 
 Apache-2.0. See `LICENSE`.
