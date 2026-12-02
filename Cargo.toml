@@ -12,7 +12,7 @@ repository = "https://github.com/dhiway/commons-cli"
 [workspace.dependencies]
 anyhow = "1.0"
 clap = { version = "4", features = ["derive"] }
-commons-node-client = { git = "https://github.com/dhiway/commons-node-client.git", rev = "2460a97632f01bbb7c08a8c57e1935238f037699", features = ["commons-profile"] }
+commons-node-client = { git = "https://github.com/dhiway/commons-node-client.git", rev = "1d15d693d992d4c6668f91eddfe9758bb4f3a2f8", features = ["commons-profile"] }
 # The release manifest's checks (`cmns update`, `cmns node upgrade`): the
 # library is the only place they live. Over https:// at a full commit.
 commons-release-verify = { git = "https://github.com/dhiway/commons-releases", rev = "b9e955461012e26fb34c25be27cbc70cb0e49727" }
@@ -38,13 +38,13 @@ tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread"] }
 # scripts/check-transport-pins.py fails when this drifts from that file.
 [patch.crates-io]
 iroh-blobs = { git = "https://github.com/dhiway/iroh-blobs", rev = "39ec1d2a226c2e6682756e498276b989cf6269d1" }
-iroh = { git = "https://github.com/dhiway/iroh", rev = "53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0" }
-iroh-base = { git = "https://github.com/dhiway/iroh", rev = "53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0" }
-iroh-dns = { git = "https://github.com/dhiway/iroh", rev = "53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0" }
-iroh-relay = { git = "https://github.com/dhiway/iroh", rev = "53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0" }
-noq = { git = "https://github.com/dhiway/noq", rev = "a651c1353017ab6643ea65880ce390fcd2df547d" }
-noq-proto = { git = "https://github.com/dhiway/noq", rev = "a651c1353017ab6643ea65880ce390fcd2df547d" }
-noq-udp = { git = "https://github.com/dhiway/noq", rev = "a651c1353017ab6643ea65880ce390fcd2df547d" }
+iroh = { git = "https://github.com/dhiway/iroh", rev = "c14b9b948e37d4fcc94955901ace9971ef14ed2f" }
+iroh-base = { git = "https://github.com/dhiway/iroh", rev = "c14b9b948e37d4fcc94955901ace9971ef14ed2f" }
+iroh-dns = { git = "https://github.com/dhiway/iroh", rev = "c14b9b948e37d4fcc94955901ace9971ef14ed2f" }
+iroh-relay = { git = "https://github.com/dhiway/iroh", rev = "c14b9b948e37d4fcc94955901ace9971ef14ed2f" }
+noq = { git = "https://github.com/dhiway/noq", rev = "95f5b865476841202c8b6e4daff09271a3afefd7" }
+noq-proto = { git = "https://github.com/dhiway/noq", rev = "95f5b865476841202c8b6e4daff09271a3afefd7" }
+noq-udp = { git = "https://github.com/dhiway/noq", rev = "95f5b865476841202c8b6e4daff09271a3afefd7" }
 
 # Release binaries are optimised (owner ruling 2026-11-20): no debug build is
 # ever published. Step G's per-platform release uses this profile.

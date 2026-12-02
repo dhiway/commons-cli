@@ -10,11 +10,11 @@
 # the crate changes that need it, bump the consumers' client pin in the same
 # review round, and re-run their gates.
 
-iroh = { git = "https://github.com/dhiway/iroh", rev = "53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0" }
-iroh-base = { git = "https://github.com/dhiway/iroh", rev = "53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0" }
-iroh-dns = { git = "https://github.com/dhiway/iroh", rev = "53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0" }
-iroh-relay = { git = "https://github.com/dhiway/iroh", rev = "53eeba9b1da316c8e6f7d1366ebcbf338f18c9e0" }
+iroh = { git = "https://github.com/dhiway/iroh", rev = "c14b9b948e37d4fcc94955901ace9971ef14ed2f" }
+iroh-base = { git = "https://github.com/dhiway/iroh", rev = "c14b9b948e37d4fcc94955901ace9971ef14ed2f" }
+iroh-dns = { git = "https://github.com/dhiway/iroh", rev = "c14b9b948e37d4fcc94955901ace9971ef14ed2f" }
+iroh-relay = { git = "https://github.com/dhiway/iroh", rev = "c14b9b948e37d4fcc94955901ace9971ef14ed2f" }
 iroh-blobs = { git = "https://github.com/dhiway/iroh-blobs", rev = "39ec1d2a226c2e6682756e498276b989cf6269d1" }
-noq = { git = "https://github.com/dhiway/noq", rev = "a651c1353017ab6643ea65880ce390fcd2df547d" }
-noq-proto = { git = "https://github.com/dhiway/noq", rev = "a651c1353017ab6643ea65880ce390fcd2df547d" }
-noq-udp = { git = "https://github.com/dhiway/noq", rev = "a651c1353017ab6643ea65880ce390fcd2df547d" }
+noq = { git = "https://github.com/dhiway/noq", rev = "95f5b865476841202c8b6e4daff09271a3afefd7" }
+noq-proto = { git = "https://github.com/dhiway/noq", rev = "95f5b865476841202c8b6e4daff09271a3afefd7" }
+noq-udp = { git = "https://github.com/dhiway/noq", rev = "95f5b865476841202c8b6e4daff09271a3afefd7" }
